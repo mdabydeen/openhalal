@@ -10052,5 +10052,77 @@
   "name": "IT per bere and bere entro are to drink, not beer",
   "ingredients": "servire per bere fresco. bere entro 3 giorni. non bere caldo. latte",
   "expect": "no_forbidden"
+ }, {
+  "name": "FR real product 3033610047360: sauternes in foie gras",
+  "ingredients": "eau, sel, sauternes, épices",
+  "expect": "haram",
+  "found": ["sauternes"],
+  "rules": ["alcoholic-drink"]
+ },
+ {
+  "name": "FR real product 3113010128781: Jurançon",
+  "ingredients": "foie gras de canard, Jurançon (0,5 %), sel",
+  "expect": "haram",
+  "found": ["canard", "jurancon"],
+  "rules": ["meat", "alcoholic-drink"]
+ },
+ {
+  "name": "FR real product 3701090800316: coteaux du Layon",
+  "ingredients": "sucre, poires, coteaux du Layon 7%",
+  "expect": "haram",
+  "found": ["coteaux du layon"],
+  "rules": ["alcoholic-drink"]
+ },
+ {
+  "name": "FR real product 3363476735409: Floc de Gascogne",
+  "ingredients": "Figue 56%, sucre, Floc de Gascogne (France) 1.45%, vinaigre",
+  "expect": "haram",
+  "found": ["floc de gascogne"],
+  "rules": ["alcoholic-drink"]
+ },
+ {
+  "name": "FR chouchen (Breton mead)",
+  "ingredients": "miel, Chouchen, sucre",
+  "expect": "haram",
+  "found": ["chouchen"],
+  "rules": ["alcoholic-drink"]
+ },
+ {
+  "name": "FR cereal flakes are not Floc",
+  "ingredients": "Flocs de 3 céréales, sucre",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR Banyuls vinegar stays clean",
+  "ingredients": "vinaigre de Banyuls, sel",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "FR monbazillac",
+  "ingredients": "foie gras, monbazillac, sel",
+  "expect": "haram",
+  "found": ["monbazillac"],
+  "rules": ["alcoholic-drink"]
+ },
+ {
+  "name": "FR loupiac",
+  "ingredients": "sucre, loupiac",
+  "expect": "haram",
+  "found": ["loupiac"],
+  "rules": ["alcoholic-drink"]
+ },
+ {
+  "name": "FR macvin",
+  "ingredients": "sucre, macvin",
+  "expect": "haram",
+  "found": ["macvin"],
+  "rules": ["alcoholic-drink"]
+ },
+ {
+  "name": "FR ratafia",
+  "ingredients": "sucre, ratafia",
+  "expect": "haram",
+  "found": ["ratafia"],
+  "rules": ["alcoholic-drink"]
  }
 ]
