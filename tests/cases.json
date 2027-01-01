@@ -10052,5 +10052,75 @@
   "name": "IT per bere and bere entro are to drink, not beer",
   "ingredients": "servire per bere fresco. bere entro 3 giorni. non bere caldo. latte",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "TL pork",
+  "ingredients": "Harina, asukal, mantika ng baboy, asin",
+  "expect": "haram"
+ },
+ {
+  "name": "TL pork fat (taba ng baboy)",
+  "ingredients": "Harina, taba ng baboy, asin",
+  "expect": "haram"
+ },
+ {
+  "name": "TL cooking fat alone (mantika) is clean",
+  "ingredients": "Harina, mantika, asin",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TL gelatin",
+  "ingredients": "Asukal, tubig, helatina, pampalasa",
+  "expect": "doubtful"
+ },
+ {
+  "name": "TL beer",
+  "ingredients": "serbesa",
+  "expect": "haram"
+ },
+ {
+  "name": "TL liquor (alak)",
+  "ingredients": "alak",
+  "expect": "haram"
+ },
+ {
+  "name": "TL palm spirit (lambanog)",
+  "ingredients": "lambanog",
+  "expect": "haram"
+ },
+ {
+  "name": "TL alcohol",
+  "ingredients": "etil alkohol",
+  "expect": "doubtful"
+ },
+ {
+  "name": "TL gulaman is agar, not gelatin",
+  "ingredients": "Asukal, tubig, gulaman, pampalasa",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TL Magic Sarap is not wine",
+  "ingredients": "Bigas, asin, asukal, Magic Sarap",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TL real product 4800361420129: Magic Sarap (not Turkish wine)",
+  "ingredients": "Magic Sarap: Lodized salt, Flavor enhancers (Monosodium glutamate, Disodium inosinate and Disodium guanylate), Sugar, Garlic, Chicken fat, Onion, Savory seasoning, Spices, Nature-identical flavor (EGG), Iron, Chicken meat",
+  "expect": "doubtful"
+ },
+ {
+  "name": "TR şarap is still wine",
+  "ingredients": "şarap",
+  "expect": "haram"
+ },
+ {
+  "name": "TL masarap (delicious) is clean",
+  "ingredients": "masarap",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "TL palm vinegar",
+  "ingredients": "sukang tuba, asin",
+  "expect": "no_forbidden"
  }
 ]

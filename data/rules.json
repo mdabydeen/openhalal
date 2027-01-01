@@ -161,6 +161,17 @@
       }
     },
     {
+      "id": "pork-tl",
+      "level": "haram",
+      "pattern": "\\bbaboy\\b",
+      "explanation": {
+        "en": "Pork meat or fat (Tagalog: baboy, mantika ng baboy, taba ng baboy).",
+        "fr": "Viande ou graisse de porc (tagalog : baboy, mantika ng baboy, taba ng baboy).",
+        "so": "Hilib ama baruur doofaar (Tagalog: baboy).",
+        "tl": "Karne o taba ng baboy: ipinagbabawal."
+      }
+    },
+    {
       "id": "pork-yo",
       "level": "haram",
       "pattern": "\\belede\\b",
@@ -478,6 +489,17 @@
       }
     },
     {
+      "id": "alcoholic-drink-tl",
+      "level": "haram",
+      "pattern": "\\b(?:alak|serbesa|lambanog|tuba)\\b",
+      "explanation": {
+        "en": "Contains an alcoholic drink (Tagalog: alak, serbesa, lambanog, tuba) used as an ingredient: forbidden by consensus.",
+        "fr": "Contient une boisson alcoolisée (tagalog : alak, serbesa, lambanog, tuba) utilisée comme ingrédient : interdit par consensus.",
+        "so": "Waxaa ku jira cabitaan khamri ah (Tagalog: alak, serbesa, lambanog, tuba) oo loo isticmaalay maaddo: waa xaaraan iyadoo la isku raacsan yahay.",
+        "tl": "May sangkap na inuming nakalalasing (alak, serbesa, lambanog, tuba): ipinagbabawal ayon sa pagkakaisa ng mga iskolar."
+      }
+    },
+    {
       "id": "alcoholic-drink-ml",
       "level": "haram",
       "pattern": "(?<![ഀ-ൿ])(?:മദ്യം|വൈൻ|ബിയർ|റം|വിസ്കി|ബ്രാണ്ടി|കള്ള്)(?![ഀ-ൿ])",
@@ -637,7 +659,7 @@
     {
       "id": "gelatin",
       "level": "doubtful",
-      "pattern": "gelatine[a-z]*|\\b(?:gelatin[ae]?|grenetina)\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|zelatin(?:a|e|i|o|u|y|om|ou)?|liivate[a-z]*|liivatte[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন|जिलेट[िी]न|ജെലാറ്റി(?:ൻ|ന്‍|ന്)|[ጄጀ][ላል]ቲን",
+      "pattern": "gelatine[a-z]*|\\b(?:gelatin[ae]?|helatina|grenetina)\\b|\\b(?:jelatin[a-z]*|j[ae]latiin|zelatyn[a-z]*|zelatin(?:a|e|i|o|u|y|om|ou)?|liivate[a-z]*|liivatte[a-z]*|(?:e|ins(?: no\\.?)?)[ .\\-–]{0,2}441|gelling agents?\\s?:?\\s?441)\\b|(?<![a-zа-яё])е[ .\\-–]{0,2}441\\b|(?:(?<=\\()|(?<=, )|(?<=,))441(?=\\s*[,)])|جيلاتين|ژلاتین|ژلاتين|(?<![а-яё])желатин[а-яё]*|(?<![α-ω])ζελατιν[α-ω]*|ゼラチン|젤라틴|جیلاتین|\\bj[ae]laa?tiin(?:ka|ku)?\\b|(?<![a-z])[a-z]*(?<!kala)(?<!kalan)liivat+e[a-z]*|জেলাটিন|जिलेट[िी]न|ജെലാറ്റി(?:ൻ|ന്‍|ന്)|[ጄጀ][ላል]ቲን",
       "explanation": {
         "en": "Gelatin of unstated origin: often pork in Europe, unless it says halal beef or fish.",
         "fr": "Gélatine d’origine non précisée : souvent de porc en Europe, sauf mention bœuf halal ou poisson.",
@@ -1138,8 +1160,13 @@
   "exceptions": [
     {
       "id": "vinegar",
-      "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|ξ[υι]δι (?:κρασιου|οινου)|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi|葡萄酒醋|와인 ?식초|포도 ?식초|vinaigre de (?:xeres|champagne|riz)|vinagre de (?:jerez|vinho)|(?:sherry|champagne|jerez|xeres|jerez[- ]xeres|prosecco|riesling) vinegar|wine (?:and|or|&) (?:cider|malt|rice|spirit|balsamic|sherry|red wine|white wine) vinegar|خل\\s*(?:ال)?نب[يی]ذ|خل\\s*(?:ال)?عنب|ワイン ?ビネガー|ワイン酢|[红紅白黄黃米]酒醋|포도주 ?식초|와인 ?비[네니]거|\\bgiam ruou(?: vang)?(?![a-z])|otet (?:de|din) vin",
-      "why": "Vinegar made from wine is permitted by most scholars once the alcohol has turned into acid."
+      "pattern": "vinaigre (?:de vin|de cidre|balsamique)|(?:red wine|white wine|wine|cider) vinegar|ξ[υι]δι (?:κρασιου|οινου)|weinessig|branntweinessig|wijnazijn|vinagre de vino|aceto (di vino|balsamico)|sarap sirkesi|uzum sirkesi|葡萄酒醋|와인 ?식초|포도 ?식초|vinaigre de (?:xeres|champagne|riz)|vinagre de (?:jerez|vinho)|(?:sherry|champagne|jerez|xeres|jerez[- ]xeres|prosecco|riesling) vinegar|wine (?:and|or|&) (?:cider|malt|rice|spirit|balsamic|sherry|red wine|white wine) vinegar|خل\\s*(?:ال)?نب[يی]ذ|خل\\s*(?:ال)?عنب|ワイン ?ビネガー|ワイン酢|[红紅白黄黃米]酒醋|포도주 ?식초|와인 ?비[네니]거|\\bgiam ruou(?: vang)?(?![a-z])|otet (?:de|din) vin|\\bsuka(?:ng| ng)[ \\t]+tuba\\b",
+      "why": "Vinegar made from wine or palm sap (sukang tuba) is permitted by most scholars once the alcohol has turned into acid."
+    },
+    {
+      "id": "seasoning-magic-sarap-tl",
+      "pattern": "\\bmagic[ \\t]+sarap\\b",
+      "why": "Tagalog/Filipino seasoning product name \"Magic Sarap\" (Tagalog sarap means \"tasty\", distinct from Turkish şarap meaning \"wine\"). Plain şarap/sarap stays haram."
     },
     {
       "id": "vinegar-yo",
