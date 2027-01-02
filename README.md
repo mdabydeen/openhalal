@@ -191,7 +191,6 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), then pick an issue labelled **good firs
 [Urdu & Persian](https://github.com/sTUNTOW/openhalal/issues/2) ·
 [Portuguese](https://github.com/sTUNTOW/openhalal/issues/3) ·
 [Polish, Russian & Bosnian](https://github.com/sTUNTOW/openhalal/issues/4) ·
-[Thai](https://github.com/sTUNTOW/openhalal/issues/45) ·
 [Swahili](https://github.com/sTUNTOW/openhalal/issues/15) ·
 [Albanian](https://github.com/sTUNTOW/openhalal/issues/16) ·
 [Hausa](https://github.com/sTUNTOW/openhalal/issues/17) ·
@@ -199,7 +198,6 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), then pick an issue labelled **good firs
 [Kurdish](https://github.com/sTUNTOW/openhalal/issues/29) ·
 [Swedish, Danish & Norwegian](https://github.com/sTUNTOW/openhalal/issues/30) ·
 [Tamil](https://github.com/sTUNTOW/openhalal/issues/67) ·
-[Tagalog / Filipino](https://github.com/sTUNTOW/openhalal/issues/69) ·
 [Yoruba](https://github.com/sTUNTOW/openhalal/issues/70) ·
 [Romanian](https://github.com/sTUNTOW/openhalal/issues/73)
 
@@ -247,12 +245,14 @@ Thank you to everyone who improved OpenHalal:
 - [@AnandPandey](https://github.com/AnandPandey): the HTTP API and Docker image, and E1517 is doubtful like E1518 (#151, #159)
 - [@hemant2186](https://github.com/hemant2186): shareable links and one-click test cases in the web demo (#149)
 - [@Susheyyy](https://github.com/Susheyyy): independent findings are no longer merged (#152)
-- [@mdabydeen](https://github.com/mdabydeen): Czech *sóju* and *kvas* false alarms, and the names of E1518 (#153, #156)
+- [@mdabydeen](https://github.com/mdabydeen): Czech *sóju* and *kvas* false alarms, the names of E1518, and French wine names such as *Sauternes* (#153, #156, #178)
 - [@nikithabharath11-collab](https://github.com/nikithabharath11-collab): the Kotlin / Java and Dart / Flutter ports (#154, #155)
 - [@anjalimishra-0007](https://github.com/anjalimishra-0007): the Swift package for iOS and macOS (#163)
 - [@cxi09l](https://github.com/cxi09l): the web demo in French and Arabic (#157)
 - [@SharanyaVermaRaj](https://github.com/SharanyaVermaRaj): microbial rennet in Czech, Polish and German (#158)
-- [@ajaycodesitbetter](https://github.com/ajaycodesitbetter): read the ingredient list from a photo in the web demo (#171)
+- [@ajaycodesitbetter](https://github.com/ajaycodesitbetter): read the ingredient list from a photo in the web demo (#171); Indonesian and Malay *minuman anggur* (wine) (#180)
+- [@Bhavnoor9407](https://github.com/Bhavnoor9407): Thai pork, gelatin and alcohol words (#177)
+- [@utkarshpatwa393-sys](https://github.com/utkarshpatwa393-sys): Tagalog / Filipino pork, gelatin and alcohol words, and *Magic Sarap* is not wine (#181)
 
 Your name goes here with your first merged pull request.
 

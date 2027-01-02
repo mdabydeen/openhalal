@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Thai: pork, gelatin, alcoholic drinks and alcohol are found in text written without spaces; หมู่ (group), wine vinegar, brewer's yeast and sugar alcohols stay clean (issue #45), thanks to @Bhavnoor9407 (#177).
+- French wines named by appellation (*Sauternes*, *Jurançon*, *Monbazillac*, *Loupiac*, *coteaux du Layon*), *Floc de Gascogne*, *macvin*, *ratafia* and *chouchen* are alcoholic drinks; cereal *flocs* stay clean (issue #77), thanks to @mdabydeen (#178).
+- Indonesian and Malay *minuman anggur* is wine; *anggur* alone stays clean because it also means grape, thanks to @ajaycodesitbetter (#180).
+- Tagalog / Filipino: *baboy* (pork), *helatina* (gelatin), *alak*, *serbesa*, *lambanog* and *tuba* are found; *sukang tuba* (vinegar) and the seasoning *Magic Sarap* stay clean (issue #69), thanks to @utkarshpatwa393-sys (#181).
 - Rust crate in `rust/` (issue #57), checked against the same `tests/cases.json` in CI, thanks to @Nandaninaulaa (#142).
 - Browser extension in `extension/` for Chrome and Firefox (issue #20): select an ingredient list on any page and choose *Check with OpenHalal*; no network call, no tracking, thanks to @anjalimishra-0007 (#169).
 - Every rule now has a Hindi explanation (issue #5), thanks to @Anushri488 (#167).
