@@ -10052,5 +10052,121 @@
   "name": "IT per bere and bere entro are to drink, not beer",
   "ingredients": "servire per bere fresco. bere entro 3 giorni. non bere caldo. latte",
   "expect": "no_forbidden"
+ },
+ {
+  "name": "TH lard",
+  "ingredients": "แป้งสาลี, น้ำมันหมู, เกลือ",
+  "expect": "haram",
+  "rules": [
+   "pork-th"
+  ]
+ },
+{
+  "name": "TH pork without spaces",
+  "ingredients": "เนื้อหมูบด",
+  "expect": "haram",
+  "rules": [
+   "pork-th"
+  ]
+ },
+{
+  "name": "TH pork in a compound",
+  "ingredients": "ข้าวหมูแดง",
+  "expect": "haram",
+  "rules": [
+   "pork-th"
+  ]
+ },
+{
+  "name": "TH gelatin",
+  "ingredients": "น้ำตาล, เจลาติน",
+  "expect": "doubtful",
+  "rules": [
+   "gelatin"
+  ]
+ },
+{
+  "name": "TH Lobo strawberry gelatin dessert 8850030168520 (ingredient excerpt)",
+  "ingredients": "น้ำตาล 88.38%, เจลาติน 9%, สารควบคุมความเป็นกรด (กรดฟูมาริก ไทรโซเดียมซิเทรต กรดแอสคอร์บิก) 2.1%",
+  "expect": "doubtful",
+  "rules": [
+   "gelatin"
+  ]
+ },
+{
+  "name": "TH spirits",
+  "ingredients": "เหล้า",
+  "expect": "haram",
+  "rules": [
+   "alcoholic-drink-th"
+  ]
+ },
+{
+  "name": "TH wine",
+  "ingredients": "ซอสไวน์แดง",
+  "expect": "haram",
+  "rules": [
+   "alcoholic-drink-th"
+  ]
+ },
+{
+  "name": "TH beer",
+  "ingredients": "เบียร์",
+  "expect": "haram",
+  "rules": [
+   "alcoholic-drink-th"
+  ]
+ },
+{
+  "name": "TH alcohol",
+  "ingredients": "แอลกอฮอล์",
+  "expect": "doubtful",
+  "rules": [
+   "alcohol-th"
+  ]
+ },
+{
+  "name": "TH ethanol",
+  "ingredients": "เอทานอล",
+  "expect": "doubtful",
+  "rules": [
+   "alcohol-th"
+  ]
+ },
+{
+  "name": "TH squid is not pork",
+  "ingredients": "ปลาหมึก, เกลือ",
+  "expect": "no_forbidden"
+ },
+{
+  "name": "TH food groups are not pork",
+  "ingredients": "อาหารครบ 5 หมู่",
+  "expect": "no_forbidden"
+ },
+{
+  "name": "TH brewer’s yeast",
+  "ingredients": "ยีสต์เบียร์",
+  "expect": "no_forbidden"
+ },
+{
+  "name": "TH beer after brewer’s yeast",
+  "ingredients": "ยีสต์เบียร์, เบียร์",
+  "expect": "haram",
+  "rules": [
+   "alcoholic-drink-th"
+  ]
+ },
+{
+  "name": "TH wine vinegar and sugar alcohol",
+  "ingredients": "น้ำส้มสายชูไวน์แดง, น้ำตาลแอลกอฮอล์",
+  "expect": "no_forbidden"
+ },
+{
+  "name": "TH wine after vinegar",
+  "ingredients": "น้ำส้มสายชูหมักจากไวน์แดง, ไวน์",
+  "expect": "haram",
+  "rules": [
+   "alcoholic-drink-th"
+  ]
  }
 ]
