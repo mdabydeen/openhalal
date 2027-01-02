@@ -10279,5 +10279,27 @@
   "rules": [
    "alcoholic-drink"
   ]
+ },
+ {
+  "name": "ID minuman anggur is wine, and reads as safe today",
+  "ingredients": "minuman anggur, gula",
+  "expect": "haram",
+  "found": [
+   "minuman anggur"
+  ],
+  "rules": [
+   "alcoholic-drink"
+  ]
+ },
+{
+  "name": "ID minuman anggur merah is wine too",
+  "ingredients": "minuman anggur merah",
+  "expect": "haram",
+  "found": [
+   "minuman anggur"
+  ],
+  "rules": [
+   "alcoholic-drink"
+  ]
  }
 ]
